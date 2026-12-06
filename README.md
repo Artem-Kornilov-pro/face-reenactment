@@ -5,6 +5,8 @@
 
 Полное описание — в разделе «Запуск» ниже и в отчёте `report/`.
 
+Репозиторий: https://git.miem.hse.ru/blank3724743/face-reenactment, зеркало — https://github.com/Artem-Kornilov-pro/face-reenactment.
+
 ## Структура
 
 | Путь | Что лежит |
