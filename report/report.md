@@ -13,7 +13,7 @@
 
 Ссылки:
 - репозиторий с кодом и отчётом: https://git.miem.hse.ru/blank3724743/face-reenactment; зеркало — https://github.com/Artem-Kornilov-pro/face-reenactment;
-- 100 сгенерированных видео: [ССЫЛКА НА ОБЛАКО].
+- 100 сгенерированных видео: https://drive.google.com/drive/folders/1szIwSeg9j3nDitDlHJ74t6lisaNnug6e?usp=sharing.
 
 # 2. Выбор генераторов
 
