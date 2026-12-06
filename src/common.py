@@ -75,3 +75,29 @@ def mux_audio(video_in: Path, audio: Path, video_out: Path, duration: float) -> 
         str(video_out),
     ]
     subprocess.run(cmd, check=True)
+
+
+def enable_mps_type_shim() -> None:
+    """Let legacy code call tensor.type('torch.mps.FloatTensor') on Apple GPUs.
+
+    TPSMM/SadTalker build coordinate grids with torch.arange(n).type(x.type()); on MPS the
+    type string is 'torch.mps.FloatTensor', which Tensor.type() cannot parse. The shim maps it
+    to the equivalent .to(device='mps', dtype=float32); every other call is passed through.
+    """
+    import torch
+
+    dtypes = {"FloatTensor": torch.float32, "HalfTensor": torch.float16, "LongTensor": torch.int64,
+              "IntTensor": torch.int32, "BoolTensor": torch.bool, "ByteTensor": torch.uint8}
+    orig = torch.Tensor.type
+    if getattr(orig, "_mps_shim", False):
+        return
+
+    def _type(self, dtype=None, non_blocking=False, **kwargs):
+        if isinstance(dtype, str) and dtype.startswith("torch.mps."):
+            return self.to(device="mps", dtype=dtypes[dtype.split(".")[-1]], non_blocking=non_blocking)
+        if dtype is None:
+            return orig(self)
+        return orig(self, dtype, non_blocking, **kwargs)
+
+    _type._mps_shim = True
+    torch.Tensor.type = _type
