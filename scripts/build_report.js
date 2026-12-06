@@ -133,7 +133,7 @@ for (const raw of lines) {
 flushPara(); flushTbl();
 
 const doc = new Document({
-  creator: "Артемий Корнилов",
+  creator: "Корнилов Артемий Александрович",
   title: "Оживление портретов и детекция дипфейков",
   styles: {
     default: { document: { run: { font: FONT, size: 24 }, paragraph: { spacing: { line: 300, after: 60 } } } },
