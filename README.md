@@ -7,6 +7,8 @@
 
 Репозиторий: https://git.miem.hse.ru/blank3724743/face-reenactment, зеркало — https://github.com/Artem-Kornilov-pro/face-reenactment.
 
+100 сгенерированных видео: https://drive.google.com/drive/folders/1szIwSeg9j3nDitDlHJ74t6lisaNnug6e?usp=sharing
+
 ## Структура
 
 | Путь | Что лежит |
