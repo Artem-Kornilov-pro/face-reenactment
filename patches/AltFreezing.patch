@@ -1,0 +1,43 @@
+diff --git a/test_tools/common.py b/test_tools/common.py
+index 8afb83c..3dbd2bf 100644
+--- a/test_tools/common.py
++++ b/test_tools/common.py
+@@ -11,8 +11,10 @@ from .ct.detection import FaceDetector
+ import cv2
+ from .utils import flatten, partition
+ 
+-detector = FaceDetector(0)
+-predictor = LandmarkPredictor(0)
++# device for face detection / landmarks: GPU id, or -1 for CPU (default 0 = upstream behaviour)
++_GPU_ID = int(os.environ.get("ALTFREEZING_GPU", "0"))
++detector = FaceDetector(_GPU_ID)
++predictor = LandmarkPredictor(_GPU_ID)
+ 
+ 
+ def get_five(ldm68):
+diff --git a/test_tools/ct/detection/alignment.py b/test_tools/ct/detection/alignment.py
+index 477e40a..2754424 100644
+--- a/test_tools/ct/detection/alignment.py
++++ b/test_tools/ct/detection/alignment.py
+@@ -438,7 +438,7 @@ def load_model(model, pretrained_path, load_to_cpu):
+     if load_to_cpu:
+         if pretrained_path is None:
+             url = "https://github.com/yinglinzheng/face_weights/releases/download/v1/mobilenet0.25_Final.pth"
+-            pretrained_dict = torch.utils.model_zoo.load_url(url,model_dir='./auxillary')
++            pretrained_dict = torch.utils.model_zoo.load_url(url, model_dir='./auxillary', map_location='cpu')
+         else:
+             pretrained_dict = torch.load(
+                 pretrained_path, map_location=lambda storage, loc: storage
+diff --git a/test_tools/ct/face_alignment/predictor.py b/test_tools/ct/face_alignment/predictor.py
+index 84942cb..d168a1e 100644
+--- a/test_tools/ct/face_alignment/predictor.py
++++ b/test_tools/ct/face_alignment/predictor.py
+@@ -21,7 +21,7 @@ def load_model(file):
+         model.load_state_dict(torch.load(file, map_location="cpu"))
+     else:
+         url = "https://github.com/yinglinzheng/face_weights/releases/download/v1/mobilenet_224_model_best_gdconv_external.pth"
+-        model.load_state_dict(torch.utils.model_zoo.load_url(url,model_dir='./auxillary'))
++        model.load_state_dict(torch.utils.model_zoo.load_url(url, model_dir='./auxillary', map_location='cpu'))
+     return model
+ 
+ 

@@ -1,0 +1,65 @@
+# Single source of truth for the experiment. All scripts read this file.
+data:
+  portraits_dir: data/portraits          # P001.png ... P050.png, 512x512
+  reference_video: data/reference/reference.mp4   # 3.0 s, 25 fps, 512x512
+  reference_audio: data/reference/reference.wav   # 3.0 s, 16 kHz mono, same recording
+  interval: [0.0, 3.0]                   # seconds, identical for both generators
+
+output:
+  videos_dir: outputs/videos             # G1_P001.mp4 ... G2_P050.mp4
+  work_dir: outputs/work                 # intermediate files, logs
+  results_dir: results
+
+generators:
+  G1:
+    name: TPSMM
+    paper: "Thin-Plate Spline Motion Model for Image Animation (CVPR 2022)"
+    repo: https://github.com/yoyo-nb/Thin-Plate-Spline-Motion-Model
+    commit: c616878812c9870ed81ac72561be2676fd7180e2
+    driving: video                       # motion transferred from reference.mp4
+    checkpoint: weights/tpsmm/vox.pth.tar
+    config: third_party/TPSMM/config/vox-256.yaml
+    mode: relative                       # upstream demo default
+    find_best_frame: false
+    img_shape: [256, 256]
+    fps: 25
+  G2:
+    name: SadTalker
+    paper: "SadTalker: Learning Realistic 3D Motion Coefficients for Stylized Audio-Driven Single Image Talking Face Animation (CVPR 2023)"
+    repo: https://github.com/OpenTalker/SadTalker
+    commit: cd4c0465ae0b54a6f85af57f5c65fec9fe23e7f8
+    driving: audio                       # speech from reference.wav
+    checkpoint_dir: weights/sadtalker
+    preprocess: crop                     # upstream default
+    size: 256
+    pose_style: 0
+    expression_scale: 1.0
+    still: false
+    batch_size: 2
+    enhancer: null
+    ref_eyeblink: null
+    ref_pose: null
+    fps: 25
+
+detectors:
+  altfreezing:
+    repo: https://github.com/ZhendongWang6/AltFreezing
+    commit: f76b061717f534dd9b21dd932e6ec53540925a8d
+    checkpoint: weights/altfreezing/model.pth
+    setting: i3d_ori.yaml                # setting/i3d_ori.yaml, classifier i3d_ori (3D ResNet-50)
+    clip_size: 32                        # from setting file
+    max_frame: 400                       # upstream demo
+    clip_stride: 1                       # upstream demo: every window of 32 consecutive frames
+    score: "mean over clips of sigmoid(final_output)"   # P(fake)
+    threshold: 0.04                      # upstream demo optimal_threshold; score >= thr -> fake
+  genconvit:
+    repo: https://github.com/erprogs/GenConViT
+    commit: 2c1d0bd7eecea94926595781a744e3f4b8b55290
+    weights:
+      ed: weights/genconvit/genconvit_ed_inference.pth
+      vae: weights/genconvit/genconvit_vae_inference.pth
+    net: genconvit                       # both branches: ED (autoencoder) + VAE
+    num_frames: 15                       # upstream default
+    fp16: false
+    score: "upstream pred_vid(): mean over frames (and both branches) of sigmoid logits"
+    rule: "argmax of mean (index 0 = FAKE, 1 = REAL); score = P0 if FAKE else 1-P1"

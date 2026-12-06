@@ -1,0 +1,17 @@
+# heavy / local artefacts
+weights/
+third_party/
+.venvs/
+outputs/
+*.zip
+*.pth
+*.pth.tar
+*.safetensors
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# os
+.DS_Store
