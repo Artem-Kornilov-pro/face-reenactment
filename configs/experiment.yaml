@@ -55,6 +55,7 @@ detectors:
     clip_stride: 1                       # upstream demo: every window of 32 consecutive frames
     score: "mean over clips of sigmoid(final_output)"   # P(fake)
     threshold: 0.04                      # upstream demo optimal_threshold; score >= thr -> fake
+    device: cpu                          # CPU == MPS to 1e-6 (checked on reference.mp4)
   genconvit:
     repo: https://github.com/erprogs/GenConViT
     commit: 2c1d0bd7eecea94926595781a744e3f4b8b55290
@@ -64,5 +65,7 @@ detectors:
     net: genconvit                       # both branches: ED (autoencoder) + VAE
     num_frames: 15                       # upstream default
     fp16: false
+    device: cpu
+    seed: 0                              # VAE branch samples noise even in eval mode
     score: "upstream pred_vid(): mean over frames (and both branches) of sigmoid logits"
     rule: "argmax of mean (index 0 = FAKE, 1 = REAL); score = P0 if FAKE else 1-P1"

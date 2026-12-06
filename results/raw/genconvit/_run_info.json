@@ -1,0 +1,22 @@
+{
+  "detector": "GenConViT",
+  "code_commit": "2c1d0bd7eecea94926595781a744e3f4b8b55290",
+  "code_patched": true,
+  "weights": {
+    "ed": "weights/genconvit/genconvit_ed_inference.pth",
+    "vae": "weights/genconvit/genconvit_vae_inference.pth"
+  },
+  "net": "genconvit",
+  "branches": [
+    "ED (autoencoder)",
+    "VAE"
+  ],
+  "num_frames": 15,
+  "seed": 0,
+  "fp16": false,
+  "face_detector": "face_recognition (dlib HOG, upsample=0)",
+  "aggregation": "upstream pred_vid(): mean over frames (and both branches) of sigmoid logits",
+  "rule": "argmax of mean (index 0 = FAKE, 1 = REAL); score = P0 if FAKE else 1-P1",
+  "device": "cpu",
+  "torch": "2.14.1"
+}

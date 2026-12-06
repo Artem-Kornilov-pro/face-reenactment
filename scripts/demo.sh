@@ -14,7 +14,7 @@ echo "== 1/4 TPSMM (motion from data/reference/reference.mp4)"
 .venvs/tpsmm/bin/python -W ignore src/gen_tpsmm.py --only "${IDS[@]}" --out "$OUT" --device cpu --overwrite
 
 echo "== 2/4 SadTalker (speech from data/reference/reference.wav)"
-.venvs/sadtalker/bin/python -W ignore src/gen_sadtalker.py --only "${IDS[@]}" --out "$OUT" --device cpu --overwrite
+.venvs/sadtalker/bin/python -W ignore src/gen_sadtalker.py --only "${IDS[@]}" --out "$OUT" --device auto --overwrite
 
 echo "== 3/4 AltFreezing"
 .venvs/altfreezing/bin/python -W ignore src/detect_altfreezing.py --videos "$OUT" --out "$OUT/detections/altfreezing" --overwrite
