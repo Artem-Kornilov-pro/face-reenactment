@@ -1,0 +1,11 @@
+Генератор,Вариант правила,Доля fake
+G1 TPSMM,"AltFreezing, порог 0.04 (штатный, demo.py)",50/50 = 100.0%
+G1 TPSMM,"AltFreezing, порог 0.5",9/50 = 18.0%
+G1 TPSMM,"GenConViT, ED+VAE (штатный)",3/50 = 6.0%
+G1 TPSMM,"GenConViT, только ветвь ED",3/50 = 6.0%
+G1 TPSMM,"GenConViT, только ветвь VAE",4/50 = 8.0%
+G2 SadTalker,"AltFreezing, порог 0.04 (штатный, demo.py)",43/50 = 86.0%
+G2 SadTalker,"AltFreezing, порог 0.5",3/50 = 6.0%
+G2 SadTalker,"GenConViT, ED+VAE (штатный)",4/50 = 8.0%
+G2 SadTalker,"GenConViT, только ветвь ED",6/50 = 12.0%
+G2 SadTalker,"GenConViT, только ветвь VAE",5/50 = 10.0%

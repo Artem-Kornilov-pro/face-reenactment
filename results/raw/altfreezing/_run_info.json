@@ -1,0 +1,15 @@
+{
+  "detector": "AltFreezing",
+  "code_commit": "f76b061717f534dd9b21dd932e6ec53540925a8d",
+  "code_patched": true,
+  "weights": "weights/altfreezing/model.pth",
+  "setting": "i3d_ori.yaml",
+  "classifier": "i3d_ori",
+  "clip_size": 32,
+  "clip_stride": 1,
+  "max_frame": 400,
+  "threshold": 0.04,
+  "aggregation": "mean over clips of sigmoid(final_output)",
+  "device": "cpu",
+  "torch": "2.14.1"
+}
