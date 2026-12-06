@@ -1,0 +1,51 @@
+Фото;Актёр;Коллекция;Исходный_файл;Кадр_с_нуля;Ссылка_на_источник
+P001.png;Actor_01;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_01.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_01.png
+P002.png;Actor_02;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_02.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_02.png
+P003.png;Actor_03;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_03.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_03.png
+P004.png;Actor_04;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_04.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_04.png
+P005.png;Actor_05;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_05.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_05.png
+P006.png;Actor_06;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_06.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_06.png
+P007.png;Actor_07;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_07.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_07.png
+P008.png;Actor_08;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_08.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_08.png
+P009.png;Actor_09;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_09.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_09.png
+P010.png;Actor_10;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_10.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_10.png
+P011.png;Actor_11;AVAPrintDB / RAVDESS;database/generation/target_identities/ravdess_identities/Actor_11.png;;https://raw.githubusercontent.com/BiDAlab/AVAPrintDB/33be41211dd85eb511e0f4021cb90c45aded69cb/database/generation/target_identities/ravdess_identities/Actor_11.png
+P012.png;Actor_01;RAVDESS;Video_Speech_Actor_01.zip/Actor_01/02-01-02-01-01-01-01.mp4;26;https://zenodo.org/records/1188976
+P013.png;Actor_02;RAVDESS;Video_Speech_Actor_02.zip/Actor_02/02-01-02-01-01-01-02.mp4;26;https://zenodo.org/records/1188976
+P014.png;Actor_03;RAVDESS;Video_Speech_Actor_03.zip/Actor_03/02-01-02-01-01-01-03.mp4;26;https://zenodo.org/records/1188976
+P015.png;Actor_04;RAVDESS;Video_Speech_Actor_04.zip/Actor_04/02-01-02-01-01-01-04.mp4;26;https://zenodo.org/records/1188976
+P016.png;Actor_05;RAVDESS;Video_Speech_Actor_05.zip/Actor_05/02-01-02-01-01-01-05.mp4;26;https://zenodo.org/records/1188976
+P017.png;Actor_06;RAVDESS;Video_Speech_Actor_06.zip/Actor_06/02-01-02-01-01-01-06.mp4;26;https://zenodo.org/records/1188976
+P018.png;Actor_07;RAVDESS;Video_Speech_Actor_07.zip/Actor_07/02-01-02-01-01-01-07.mp4;26;https://zenodo.org/records/1188976
+P019.png;Actor_08;RAVDESS;Video_Speech_Actor_08.zip/Actor_08/02-01-02-01-01-01-08.mp4;26;https://zenodo.org/records/1188976
+P020.png;Actor_09;RAVDESS;Video_Speech_Actor_09.zip/Actor_09/02-01-02-01-01-01-09.mp4;26;https://zenodo.org/records/1188976
+P021.png;Actor_10;RAVDESS;Video_Speech_Actor_10.zip/Actor_10/02-01-02-01-01-01-10.mp4;26;https://zenodo.org/records/1188976
+P022.png;Actor_11;RAVDESS;Video_Speech_Actor_11.zip/Actor_11/02-01-02-01-01-01-11.mp4;26;https://zenodo.org/records/1188976
+P023.png;Actor_01;RAVDESS;Video_Speech_Actor_01.zip/Actor_01/02-01-03-01-01-01-01.mp4;29;https://zenodo.org/records/1188976
+P024.png;Actor_02;RAVDESS;Video_Speech_Actor_02.zip/Actor_02/02-01-03-01-01-01-02.mp4;29;https://zenodo.org/records/1188976
+P025.png;Actor_03;RAVDESS;Video_Speech_Actor_03.zip/Actor_03/02-01-03-01-01-01-03.mp4;29;https://zenodo.org/records/1188976
+P026.png;Actor_04;RAVDESS;Video_Speech_Actor_04.zip/Actor_04/02-01-03-01-01-01-04.mp4;29;https://zenodo.org/records/1188976
+P027.png;Actor_05;RAVDESS;Video_Speech_Actor_05.zip/Actor_05/02-01-03-01-01-01-05.mp4;29;https://zenodo.org/records/1188976
+P028.png;Actor_06;RAVDESS;Video_Speech_Actor_06.zip/Actor_06/02-01-03-01-01-01-06.mp4;29;https://zenodo.org/records/1188976
+P029.png;Actor_07;RAVDESS;Video_Speech_Actor_07.zip/Actor_07/02-01-03-01-01-01-07.mp4;29;https://zenodo.org/records/1188976
+P030.png;Actor_08;RAVDESS;Video_Speech_Actor_08.zip/Actor_08/02-01-03-01-01-01-08.mp4;29;https://zenodo.org/records/1188976
+P031.png;Actor_09;RAVDESS;Video_Speech_Actor_09.zip/Actor_09/02-01-03-01-01-01-09.mp4;29;https://zenodo.org/records/1188976
+P032.png;Actor_10;RAVDESS;Video_Speech_Actor_10.zip/Actor_10/02-01-03-01-01-01-10.mp4;29;https://zenodo.org/records/1188976
+P033.png;Actor_11;RAVDESS;Video_Speech_Actor_11.zip/Actor_11/02-01-03-01-01-01-11.mp4;29;https://zenodo.org/records/1188976
+P034.png;Actor_01;RAVDESS;Video_Speech_Actor_01.zip/Actor_01/02-01-04-01-01-01-01.mp4;28;https://zenodo.org/records/1188976
+P035.png;Actor_02;RAVDESS;Video_Speech_Actor_02.zip/Actor_02/02-01-04-01-01-01-02.mp4;28;https://zenodo.org/records/1188976
+P036.png;Actor_03;RAVDESS;Video_Speech_Actor_03.zip/Actor_03/02-01-04-01-01-01-03.mp4;28;https://zenodo.org/records/1188976
+P037.png;Actor_04;RAVDESS;Video_Speech_Actor_04.zip/Actor_04/02-01-04-01-01-01-04.mp4;28;https://zenodo.org/records/1188976
+P038.png;Actor_05;RAVDESS;Video_Speech_Actor_05.zip/Actor_05/02-01-04-01-01-01-05.mp4;28;https://zenodo.org/records/1188976
+P039.png;Actor_06;RAVDESS;Video_Speech_Actor_06.zip/Actor_06/02-01-04-01-01-01-06.mp4;28;https://zenodo.org/records/1188976
+P040.png;Actor_07;RAVDESS;Video_Speech_Actor_07.zip/Actor_07/02-01-04-01-01-01-07.mp4;28;https://zenodo.org/records/1188976
+P041.png;Actor_08;RAVDESS;Video_Speech_Actor_08.zip/Actor_08/02-01-04-01-01-01-08.mp4;28;https://zenodo.org/records/1188976
+P042.png;Actor_09;RAVDESS;Video_Speech_Actor_09.zip/Actor_09/02-01-04-01-01-01-09.mp4;28;https://zenodo.org/records/1188976
+P043.png;Actor_10;RAVDESS;Video_Speech_Actor_10.zip/Actor_10/02-01-04-01-01-01-10.mp4;28;https://zenodo.org/records/1188976
+P044.png;Actor_11;RAVDESS;Video_Speech_Actor_11.zip/Actor_11/02-01-04-01-01-01-11.mp4;28;https://zenodo.org/records/1188976
+P045.png;Actor_01;RAVDESS;Video_Speech_Actor_01.zip/Actor_01/02-01-08-01-01-01-01.mp4;27;https://zenodo.org/records/1188976
+P046.png;Actor_02;RAVDESS;Video_Speech_Actor_02.zip/Actor_02/02-01-08-01-01-01-02.mp4;27;https://zenodo.org/records/1188976
+P047.png;Actor_03;RAVDESS;Video_Speech_Actor_03.zip/Actor_03/02-01-08-01-01-01-03.mp4;27;https://zenodo.org/records/1188976
+P048.png;Actor_04;RAVDESS;Video_Speech_Actor_04.zip/Actor_04/02-01-08-01-01-01-04.mp4;27;https://zenodo.org/records/1188976
+P049.png;Actor_05;RAVDESS;Video_Speech_Actor_05.zip/Actor_05/02-01-08-01-01-01-05.mp4;27;https://zenodo.org/records/1188976
+P050.png;Actor_06;RAVDESS;Video_Speech_Actor_06.zip/Actor_06/02-01-08-01-01-01-06.mp4;27;https://zenodo.org/records/1188976
