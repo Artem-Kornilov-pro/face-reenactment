@@ -23,6 +23,7 @@ generators:
     find_best_frame: false
     img_shape: [256, 256]
     fps: 25
+    device: cpu                          # upstream code is not MPS-ready; CPU ~40 s/video
   G2:
     name: SadTalker
     paper: "SadTalker: Learning Realistic 3D Motion Coefficients for Stylized Audio-Driven Single Image Talking Face Animation (CVPR 2023)"
@@ -40,6 +41,8 @@ generators:
     ref_eyeblink: null
     ref_pose: null
     fps: 25
+    device: mps                          # Apple GPU via Tensor.type shim (src/common.py)
+    seed: 0                              # SadTalker samples eye blinks randomly
 
 detectors:
   altfreezing:
